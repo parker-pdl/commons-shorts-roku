@@ -1,8 +1,53 @@
 {
   "providerName": "Commons Shorts by: ParkerDataLink.com",
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2026-11-30",
   "language": "en",
   "categories": [
+    {
+      "title": "Top App Picks",
+      "items": [
+        {
+          "id": "pdl-top5-kids-apps",
+          "title": "Top 5 Kids Apps",
+          "year": "2026",
+          "description": "Ellen from App Culture counts down the top 5 kids apps and games that are free or low cost right now. A Parker Data Link promo. Visit parkerdatalink.com",
+          "poster": "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/py/top-app-picks/pdl-top5-kids-apps.jpg",
+          "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/TOP%205%20KIDS%20APP%27s.converted.mp4",
+          "streamFormat": "mp4",
+          "license": "Parker Data Link original"
+        },
+        {
+          "id": "pdl-top5-holiday-apps",
+          "title": "Top 5 Holiday Apps",
+          "year": "2026",
+          "description": "Ellen from App Culture counts down five holiday apps you must have, from Thanksgiving leftovers to Santa's Naughty or Nice List. All five are made by Parker Data Link. Visit parkerdatalink.com",
+          "poster": "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/py/top-app-picks/pdl-top5-holiday-apps.jpg",
+          "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/Top%205%20Holiday%20Apps.mp4",
+          "streamFormat": "mp4",
+          "license": "Parker Data Link original"
+        },
+        {
+          "id": "pdl-top5-security-apps",
+          "title": "Top 5 Security & Software Apps",
+          "year": "2026",
+          "description": "Ellen from App Culture counts down the top 5 free and low-cost software and security apps right now. A Parker Data Link promo. Visit parkerdatalink.com",
+          "poster": "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/py/top-app-picks/pdl-top5-security-apps.jpg",
+          "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/Top%205%20Security%20Converted.mp4",
+          "streamFormat": "mp4",
+          "license": "Parker Data Link original"
+        },
+        {
+          "id": "pdl-top10-halloween-apps",
+          "title": "Top 10 Halloween Apps & Games",
+          "year": "2026",
+          "description": "App Culture: Halloween Edition. Ellen counts down ten scary apps and games for Halloween. A Parker Data Link promo. Visit parkerdatalink.com",
+          "poster": "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/py/top-app-picks/pdl-top10-halloween-apps.jpg",
+          "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/Top%20Halloween-App-Promo.mp4",
+          "streamFormat": "mp4",
+          "license": "Parker Data Link original"
+        }
+      ]
+    },
     {
       "title": "Top 5 Classic Horror",
       "items": [
