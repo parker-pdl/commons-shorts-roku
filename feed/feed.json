@@ -45,6 +45,16 @@
           "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/Top%20Halloween-App-Promo.mp4",
           "streamFormat": "mp4",
           "license": "Parker Data Link original"
+        },
+        {
+          "id": "pdl-top5-streaming-channels",
+          "title": "Top 5 Free Streaming Channels",
+          "year": "2026",
+          "description": "Ellen from App Culture counts down the top 5 free streaming channels right now. A Parker Data Link promo. Visit parkerdatalink.com",
+          "poster": "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/py/top-app-picks/pdl-top5-streaming-channels.jpg",
+          "streamUrl": "https://pub-0f39496c220a45baa25da17ca5fee41b.r2.dev/Top%205%20Free%20Streaming%20Channels.mp4",
+          "streamFormat": "mp4",
+          "license": "Parker Data Link original"
         }
       ]
     },
