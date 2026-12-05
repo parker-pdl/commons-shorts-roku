@@ -13,7 +13,8 @@
                                              "description":  "Rocky questions the strict routine set by her father after meeting a girl in a local launderette. Written and directed by James Arden. CC BY, via Vimeo: https://vimeo.com/553298373",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/leopard-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/leopard-short-film.jpg"
                                          },
                                          {
                                              "id":  "dark-short-film",
@@ -22,7 +23,8 @@
                                              "description":  "The short film behind the song \"Dark\" by My Darling Light, set in New York City. CC BY, via Vimeo: https://vimeo.com/499628820",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/dark-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/dark-short-film.jpg"
                                          },
                                          {
                                              "id":  "goldfish-short-film",
@@ -31,7 +33,8 @@
                                              "description":  "Award-winning drama by Christina Xing. Best Drama, All American High School Film Festival. CC BY, via Vimeo: https://vimeo.com/177140238",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/goldfish-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/goldfish-short-film.jpg"
                                          },
                                          {
                                              "id":  "away-short-film",
@@ -40,7 +43,8 @@
                                              "description":  "A short documentary on NYC surf culture, told through three women surfers at Rockaway Beach. Directed by Elisa Bates. CC BY, via Vimeo: https://vimeo.com/107501568",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/away-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/away-short-film.jpg"
                                          },
                                          {
                                              "id":  "nimbi-short-documentary",
@@ -49,7 +53,8 @@
                                              "description":  "Juno Award-winning band Fond of Tigers record their first album in nearly a decade. Directed by Colin Garcia. CC BY, via Vimeo: https://vimeo.com/150873816",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/nimbi-short-documentary.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/nimbi-short-documentary.jpg"
                                          }
                                      ]
                        },
@@ -1745,7 +1750,8 @@
                                              "description":  "Rocky questions the strict routine set by her father after meeting a girl in a local launderette. Written and directed by James Arden. CC BY, via Vimeo: https://vimeo.com/553298373",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/leopard-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/leopard-short-film.jpg"
                                          },
                                          {
                                              "id":  "dark-short-film",
@@ -1754,7 +1760,8 @@
                                              "description":  "The short film behind the song \"Dark\" by My Darling Light, set in New York City. CC BY, via Vimeo: https://vimeo.com/499628820",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/dark-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/dark-short-film.jpg"
                                          },
                                          {
                                              "id":  "goldfish-short-film",
@@ -1763,7 +1770,8 @@
                                              "description":  "Award-winning drama by Christina Xing. Best Drama, All American High School Film Festival. CC BY, via Vimeo: https://vimeo.com/177140238",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/goldfish-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/goldfish-short-film.jpg"
                                          }
                                      ]
                        },
@@ -1948,7 +1956,8 @@
                                              "description":  "A short documentary on NYC surf culture, told through three women surfers at Rockaway Beach. Directed by Elisa Bates. CC BY, via Vimeo: https://vimeo.com/107501568",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/away-short-film.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/away-short-film.jpg"
                                          },
                                          {
                                              "id":  "nimbi-short-documentary",
@@ -1957,7 +1966,8 @@
                                              "description":  "Juno Award-winning band Fond of Tigers record their first album in nearly a decade. Directed by Colin Garcia. CC BY, via Vimeo: https://vimeo.com/150873816",
                                              "streamUrl":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/nimbi-short-documentary.mp4",
                                              "streamFormat":  "mp4",
-                                             "license":  "CC BY"
+                                             "license":  "CC BY",
+                                             "poster":  "https://pub-4a1ee3e926844caba75e0b33d0b2208d.r2.dev/wcg/posters/nimbi-short-documentary.jpg"
                                          }
                                      ]
                        },
